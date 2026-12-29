@@ -110,8 +110,3 @@ Y. Wang, M. Feng, H. Yang, Y. Li, H. Luo, and R. Zhao, “Advanced Packaging for
 
 This repository documents an academic simulation study based on the above reference. It should not be interpreted as an independently validated commercial package design or a qualification report.
 
-## Reproducibility and limitations
-
-The presentation records the model objectives, selected materials, selected thermal conditions and comparative outputs. It does not include the native COMSOL model file, complete geometry dimensions, full material-property definitions, mesh-independence study, solver configuration, complete electrical boundary conditions or validation against experimental measurements. Consequently, the results are presented as reported simulation outcomes, not independently reproducible or experimentally validated performance claims.
-
-For a fully reproducible release, add the native COMSOL model (if shareable), complete parameter tables, mesh and solver details, all boundary conditions, and exported numerical result data.
