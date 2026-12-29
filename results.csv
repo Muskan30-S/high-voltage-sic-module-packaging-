@@ -1,0 +1,4 @@
+Simulation Parameter,Module A,Module B,Unit,Reduction in Module A
+Maximum Temperature,365.70,398.85,K,8.31%
+Maximum Deformation,0.0147514,0.0416563,mm,64.59%
+Maximum Electric Field,13.4,55.7,kV/mm,75.94%
